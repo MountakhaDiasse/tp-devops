@@ -1,0 +1,4 @@
+node_modules/
+tp-devops/
+.env
+npm-debug.log
